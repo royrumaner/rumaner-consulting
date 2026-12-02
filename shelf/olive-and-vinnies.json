@@ -1,0 +1,1312 @@
+{
+  "packType": "shelf",
+  "storeId": "olive-and-vinnies",
+  "storeName": "Olive & Vinnie's",
+  "packId": "2026-12-01-001",
+  "publishedAt": "2026-12-01T22:30:17-06:00",
+  "schemaVersion": 1,
+  "checksum": "441e642bc731af9ca142dc31ddaed1f1f14a0838588eb4cb02ea27ce1a609066",
+  "products": [
+    {
+      "id": "ov-001",
+      "name": "A Little Luxury",
+      "brand": "Olive 'n Vinnie's",
+      "price": 29.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-002",
+      "name": "Popcorn Basket",
+      "brand": "Olive 'n Vinnie's",
+      "price": 40.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-003",
+      "name": "The Ultimate Feast",
+      "brand": "Olive 'n Vinnie's",
+      "price": 120.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-004",
+      "name": "The Feast",
+      "brand": "Olive 'n Vinnie's",
+      "price": 70.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-005",
+      "name": "The Taste: Four Minis",
+      "brand": "Olive 'n Vinnie's",
+      "price": 25.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-006",
+      "name": "The Taste: Bottle + Mini",
+      "brand": "Olive 'n Vinnie's",
+      "price": 25.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-007",
+      "name": "Oregano Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-008",
+      "name": "Leek Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-009",
+      "name": "Little Italy Wedding Soup Mix",
+      "brand": "Frontier Soups",
+      "price": 10.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-010",
+      "name": "Thai Wai Coconut Curry Soup Mix",
+      "brand": "Frontier Soups",
+      "price": 9.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-011",
+      "name": "Mississippi Delta Tomato Basil Soup Mix",
+      "brand": "Frontier Soups",
+      "price": 9.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-012",
+      "name": "Virginia Blue Ridge Broccoli Cheddar Soup Mix",
+      "brand": "Frontier Soups",
+      "price": 9.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-013",
+      "name": "Arizona Sunset Enchilada Soup Mix",
+      "brand": "Frontier Soups",
+      "price": 9.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-014",
+      "name": "Florida Sunshine Red Pepper Corn Chowder Mix",
+      "brand": "Frontier Soups",
+      "price": 9.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-015",
+      "name": "Nebraska Barn Raising Split Pea Soup Mix",
+      "brand": "Frontier Soups",
+      "price": 10.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-016",
+      "name": "Rocky Mountain Trail Loaded Potato Soup Mix",
+      "brand": "Frontier Soups",
+      "price": 10.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-017",
+      "name": "New Orleans Front Porch Creole Jambalaya Soup Mix",
+      "brand": "Frontier Soups",
+      "price": 9.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-018",
+      "name": "South of the Border Tortilla Soup Mix",
+      "brand": "Frontier Soups",
+      "price": 9.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-019",
+      "name": "Chicago Bistro French Onion Soup Mix",
+      "brand": "Frontier Soups",
+      "price": 9.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-020",
+      "name": "Indiana Harvest Sausage & Lentil Soup Mix",
+      "brand": "Frontier Soups",
+      "price": 10.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-021",
+      "name": "Avocado & Dill Green Goddess Dip Mix",
+      "brand": "Frontier Soups",
+      "price": 6.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-022",
+      "name": "Illinois Prairie Corn Chowder Mix",
+      "brand": "Frontier Soups",
+      "price": 10.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-023",
+      "name": "Colorado Campfire Chicken Stew Mix",
+      "brand": "Frontier Soups",
+      "price": 10.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-024",
+      "name": "Thai Style Golden Peanut Soup Mix",
+      "brand": "Frontier Soups",
+      "price": 9.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-025",
+      "name": "Classic Spinach Artichoke Dip Mix",
+      "brand": "Frontier Soups",
+      "price": 6.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-026",
+      "name": "Dakota Territory Beef Barley Stew Mix",
+      "brand": "Frontier Soups",
+      "price": 10.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-027",
+      "name": "Ohio Valley Vegetable Soup Mix",
+      "brand": "Frontier Soups",
+      "price": 10.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-028",
+      "name": "Texas Wrangler Black Bean Soup Mix",
+      "brand": "Frontier Soups",
+      "price": 10.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-029",
+      "name": "New York Corner Caf\u00e9 Minestrone Soup Mix",
+      "brand": "Frontier Soups",
+      "price": 10.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-030",
+      "name": "Chipotle Taco Dip Mix",
+      "brand": "Frontier Soups",
+      "price": 6.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-031",
+      "name": "Ultimate Pizza Gift Basket",
+      "brand": "Olive 'n Vinnie's",
+      "price": 150.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-032",
+      "name": "Sinful Delight Flavored Coffee, 1.5oz Bag",
+      "brand": "Olive 'n Vinnie's",
+      "price": 3.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-033",
+      "name": "Dark Voyage Dark Roast Coffee, 1.5oz Bag",
+      "brand": "Olive 'n Vinnie's",
+      "price": 3.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-034",
+      "name": "Death's Door Dark Roast Coffee, 1.5oz Bag",
+      "brand": "Olive 'n Vinnie's",
+      "price": 3.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-035",
+      "name": "Old Fashioned Flavored Coffee, 1.5oz Bag - Supper Club Series",
+      "brand": "Olive 'n Vinnie's",
+      "price": 3.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-036",
+      "name": "Black and Tan Medium Roast Coffee, 1.5oz Bag",
+      "brand": "Olive 'n Vinnie's",
+      "price": 3.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-037",
+      "name": "Jamaican Me Crazy Flavored Coffee, 1.5oz Bag",
+      "brand": "Olive 'n Vinnie's",
+      "price": 3.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-038",
+      "name": "Highlander Grogg Flavored Coffee, 1.5oz Bag",
+      "brand": "Olive 'n Vinnie's",
+      "price": 3.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-039",
+      "name": "Breakfast Blend Medium Roast Coffee, 1.5oz Bag",
+      "brand": "Olive 'n Vinnie's",
+      "price": 3.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-040",
+      "name": "Door County Maple Flavored Coffee, 1.5oz Bag - Fall Seasonal",
+      "brand": "Olive 'n Vinnie's",
+      "price": 3.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-041",
+      "name": "Vanilla Cr\u00e8me Brulee Flavored Coffee, 1.5oz Bag",
+      "brand": "Olive 'n Vinnie's",
+      "price": 3.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-042",
+      "name": "Cherry Creme Flavored Coffee, 1.5oz Bag",
+      "brand": "Olive 'n Vinnie's",
+      "price": 3.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-043",
+      "name": "100% Colombian Specialty Coffee, 1.5oz Bag",
+      "brand": "Olive 'n Vinnie's",
+      "price": 3.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-044",
+      "name": "Country Morning Blend Medium Roast Ground Coffee, 8oz Bag",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": false,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-045",
+      "name": "Dark Voyage Dark Roast Ground Coffee, 10oz Bag",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-046",
+      "name": "Death's Door Dark Roast Ground Coffee, 10oz Bag",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-047",
+      "name": "Black Truffle Sea Salt",
+      "brand": "Olive 'n Vinnie's",
+      "price": 13.5,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-048",
+      "name": "Papa Valachy - Cajun Seasoning",
+      "brand": "Papa Valachy",
+      "price": 11.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-049",
+      "name": "Roasted Garlic Dip Mix",
+      "brand": "Olive 'n Vinnie's",
+      "price": 5.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-050",
+      "name": "Dillest Dill Dip Mix",
+      "brand": "Olive 'n Vinnie's",
+      "price": 5.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-051",
+      "name": "Cinnamon Pear Dark Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-052",
+      "name": "Blackberry Ginger Dark Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-053",
+      "name": "Black Currant Dark Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-054",
+      "name": "Greek Sage Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-055",
+      "name": "Rosemary Fused Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-056",
+      "name": "Blood Orange Fused Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-057",
+      "name": "Lemon Fused Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-058",
+      "name": "Persian Lime Fused Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-059",
+      "name": "Dill Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-060",
+      "name": "Madagascar Black Peppercorn Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "extreme"
+    },
+    {
+      "id": "ov-061",
+      "name": "Ginger and Black Garlic Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "extraHot"
+    },
+    {
+      "id": "ov-062",
+      "name": "OliveWood Smoked Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-063",
+      "name": "Natural Butter Fused Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-064",
+      "name": "Infused Tuscan Herb Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-065",
+      "name": "Wild Mushroom and Sage Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-066",
+      "name": "Milanese Gremolata Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-067",
+      "name": "Herbs de Provence Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "extraHot"
+    },
+    {
+      "id": "ov-068",
+      "name": "Infused Garlic Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-069",
+      "name": "Cilantro and Roasted Onion Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "extraHot"
+    },
+    {
+      "id": "ov-070",
+      "name": "Infused Basil Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-071",
+      "name": "Cobrancosa Extra Virgin Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-072",
+      "name": "Picual Extra Virgin Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 18.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-073",
+      "name": "Ultra Premium White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-074",
+      "name": "Lambrusco Wine Vinegar",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-075",
+      "name": "Jalapeno Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 21.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-076",
+      "name": "Calabrian Pesto",
+      "brand": "Olive 'n Vinnie's",
+      "price": 20.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-077",
+      "name": "Gochujang Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 20.0,
+      "inStock": true,
+      "heat": "extraHot"
+    },
+    {
+      "id": "ov-078",
+      "name": "25 year old Denissimo Dark Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 29.0,
+      "inStock": true,
+      "heat": "extreme"
+    },
+    {
+      "id": "ov-079",
+      "name": "Gourmet White Truffle Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 32.0,
+      "inStock": true,
+      "heat": "extreme"
+    },
+    {
+      "id": "ov-080",
+      "name": "Sherry Wine Vinegar",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-081",
+      "name": "Harissa Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 20.0,
+      "inStock": true,
+      "heat": "extraHot"
+    },
+    {
+      "id": "ov-082",
+      "name": "French Red Wine Vinegar",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-083",
+      "name": "Smokey Chipotle Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 20.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-084",
+      "name": "Champagne White Vinegar",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-085",
+      "name": "The Spread",
+      "brand": "Olive 'n Vinnie's",
+      "price": 35.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-086",
+      "name": "Kentucky Homestead Chicken & Rice Soup Mix",
+      "brand": "Frontier Soups",
+      "price": 9.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-087",
+      "name": "Connecticut Cottage Chicken Noodle Soup Mix",
+      "brand": "Frontier Soups",
+      "price": 9.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-088",
+      "name": "Michigan Backroads Country Chili Mix",
+      "brand": "Frontier Soups",
+      "price": 10.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-089",
+      "name": "Cherry Jam",
+      "brand": "Olive 'n Vinnie's",
+      "price": 9.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-090",
+      "name": "Honey Straws",
+      "brand": "Olive 'n Vinnie's",
+      "price": 6.5,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-091",
+      "name": "Stinger's Honey",
+      "brand": "Olive 'n Vinnie's",
+      "price": 9.5,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-092",
+      "name": "Gourmet Popcorn",
+      "brand": "Olive 'n Vinnie's",
+      "price": 7.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-093",
+      "name": "Gourmet Olives",
+      "brand": "Olive 'n Vinnie's",
+      "price": 13.5,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-094",
+      "name": "Artisan Crisps",
+      "brand": "Olive 'n Vinnie's",
+      "price": 9.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-095",
+      "name": "Soberdough Bread",
+      "brand": "Olive 'n Vinnie's",
+      "price": 11.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-096",
+      "name": "Dipping Dish - White",
+      "brand": "Olive 'n Vinnie's",
+      "price": 15.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-097",
+      "name": "Dipping Dish - Green",
+      "brand": "Olive 'n Vinnie's",
+      "price": 15.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-098",
+      "name": "Frontier Soups",
+      "brand": "Olive 'n Vinnie's",
+      "price": 9.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-099",
+      "name": "Second City Seasoning",
+      "brand": "Olive 'n Vinnie's",
+      "price": 9.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-100",
+      "name": "ZPasta Fiori",
+      "brand": "ZPasta",
+      "price": 12.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-101",
+      "name": "ZPasta Conchiglie",
+      "brand": "ZPasta",
+      "price": 12.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-102",
+      "name": "Papa Valachy - Papa\u2019s Secret Weapon",
+      "brand": "Papa Valachy",
+      "price": 11.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-103",
+      "name": "The Spice House - Lake Shore Shallot",
+      "brand": "The Spice House",
+      "price": 11.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-104",
+      "name": "Strawberry Kiwi Rose Balsamic Vinegar",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-105",
+      "name": "Cayenne Chili Fused Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 21.0,
+      "inStock": true,
+      "heat": "extreme"
+    },
+    {
+      "id": "ov-106",
+      "name": "Baklouti Green Chile Fused Olive Oil",
+      "brand": "Olive 'n Vinnie's",
+      "price": 21.0,
+      "inStock": true,
+      "heat": "extraHot"
+    },
+    {
+      "id": "ov-107",
+      "name": "Traditional 18 Year Old Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 19.0,
+      "inStock": true,
+      "heat": "extreme"
+    },
+    {
+      "id": "ov-108",
+      "name": "Blenheim Apricot White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-109",
+      "name": "Lemongrass Mint White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-110",
+      "name": "Gravenstein Apple White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-111",
+      "name": "Umeboshi Plum White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-112",
+      "name": "Cara Cara Orange-Vanilla White Balsamic Vinegar",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-113",
+      "name": "A-Premium White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-114",
+      "name": "Golden Pineapple White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-115",
+      "name": "Ripe Peach White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-116",
+      "name": "Oregano White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-117",
+      "name": "Mango (Alfoos) White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-118",
+      "name": "Lemon (Sicilian) White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "extraHot"
+    },
+    {
+      "id": "ov-119",
+      "name": "Honey Ginger White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-120",
+      "name": "Grapefruit White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-121",
+      "name": "Cranberry Pear White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-122",
+      "name": "Coconut White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-123",
+      "name": "Elderberry Dark Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-124",
+      "name": "Neapolitan Herb Dark Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-125",
+      "name": "Wild Blueberry Dark Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-126",
+      "name": "Vanilla Dark Balsamic Vinegar",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-127",
+      "name": "Strawberry Dark Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-128",
+      "name": "Red Apple Dark Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-129",
+      "name": "Raspberry Dark Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-130",
+      "name": "A-Premium Dark Balsamic TART",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-131",
+      "name": "Vermont Maple Dark Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-132",
+      "name": "Lavender Dark Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-133",
+      "name": "Fig (Black Mission) Dark Balsamic Vinegar",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-134",
+      "name": "Espresso Dark Balsamic Vinegar",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "extreme"
+    },
+    {
+      "id": "ov-135",
+      "name": "Mad Dog Merrill - Gramma Hazel's",
+      "brand": "Mad Dog Merrill",
+      "price": 11.0,
+      "inStock": true,
+      "heat": "extraHot"
+    },
+    {
+      "id": "ov-136",
+      "name": "Chocolate Rings",
+      "brand": "Olive 'n Vinnie's",
+      "price": 11.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-137",
+      "name": "Coconut Thai Chili Hot Sauce",
+      "brand": "Gindos",
+      "price": 15.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-138",
+      "name": "Elderflower White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-139",
+      "name": "Pomegranate Quince White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-140",
+      "name": "Cascadian Wild Raspberry White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-141",
+      "name": "Key Lime White Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "mild"
+    },
+    {
+      "id": "ov-142",
+      "name": "Black Cherry Dark Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-143",
+      "name": "Tangerine Dark Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "medium"
+    },
+    {
+      "id": "ov-144",
+      "name": "Pomegranate Dark Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "hot"
+    },
+    {
+      "id": "ov-145",
+      "name": "Dark Chocolate Dark Balsamic",
+      "brand": "Olive 'n Vinnie's",
+      "price": 17.0,
+      "inStock": true,
+      "heat": "extreme"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "prosciutto-wrapped-asparagus-spears",
+      "title": "Prosciutto Wrapped Asparagus Spears",
+      "productIds": [
+        "ov-063",
+        "ov-068",
+        "ov-047"
+      ]
+    },
+    {
+      "id": "shrimp-with-chili-lime-dipping-sauce",
+      "title": "Shrimp with Chili Lime Dipping Sauce",
+      "productIds": []
+    },
+    {
+      "id": "baked-chicken-with-dijon-and-balsamic",
+      "title": "Baked Chicken with Dijon & Balsamic Vinegar",
+      "productIds": [
+        "ov-128"
+      ]
+    },
+    {
+      "id": "chopped-kale-salad",
+      "title": "Chopped Kale Salad...Awesome",
+      "productIds": [
+        "ov-118",
+        "ov-066",
+        "ov-056"
+      ]
+    },
+    {
+      "id": "delicious-grapefruit-and-avocado",
+      "title": "Delicious Grapefruit and Avocado",
+      "productIds": [
+        "ov-120"
+      ]
+    },
+    {
+      "id": "spring-salad",
+      "title": "Spring Salad",
+      "productIds": [
+        "ov-057",
+        "ov-125"
+      ]
+    },
+    {
+      "id": "mardi-gras-rice",
+      "title": "Mardi Gras Rice",
+      "productIds": [
+        "ov-066",
+        "ov-057",
+        "ov-083"
+      ]
+    },
+    {
+      "id": "balsamic-sparklers",
+      "title": "Balsamic Sparklers",
+      "productIds": [
+        "ov-121",
+        "ov-115"
+      ]
+    },
+    {
+      "id": "angelas-vinaigrette",
+      "title": "Angela's Vinaigrette",
+      "productIds": []
+    },
+    {
+      "id": "peanut-sauce",
+      "title": "Peanut Sauce",
+      "productIds": [
+        "ov-131"
+      ]
+    },
+    {
+      "id": "tomato-and-roasted-corn-salsa",
+      "title": "Tomato and Roasted Corn Salsa",
+      "productIds": [
+        "ov-058"
+      ]
+    },
+    {
+      "id": "karens-chicken",
+      "title": "Karen's Chicken",
+      "productIds": [
+        "ov-119",
+        "ov-056"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "a": "ov-047",
+      "b": "ov-063"
+    },
+    {
+      "a": "ov-047",
+      "b": "ov-068"
+    },
+    {
+      "a": "ov-056",
+      "b": "ov-066"
+    },
+    {
+      "a": "ov-056",
+      "b": "ov-118"
+    },
+    {
+      "a": "ov-056",
+      "b": "ov-119"
+    },
+    {
+      "a": "ov-057",
+      "b": "ov-066"
+    },
+    {
+      "a": "ov-057",
+      "b": "ov-083"
+    },
+    {
+      "a": "ov-057",
+      "b": "ov-125"
+    },
+    {
+      "a": "ov-063",
+      "b": "ov-068"
+    },
+    {
+      "a": "ov-066",
+      "b": "ov-083"
+    },
+    {
+      "a": "ov-066",
+      "b": "ov-118"
+    },
+    {
+      "a": "ov-115",
+      "b": "ov-121"
+    }
+  ]
+}
