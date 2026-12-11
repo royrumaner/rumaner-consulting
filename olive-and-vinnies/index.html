@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olive &amp; Vinnie's — Glen Ellyn, IL</title>
+<meta name="description" content="Browse the shelf at Olive & Vinnie's in Glen Ellyn — olive oils, vinegars, hot sauces, soups and more, plus recipes that use them.">
+<style>
+  :root {
+    --bg: #101014; --surface: #1a1a21; --surface2: #22222c;
+    --text: #F5F2EA; --muted: #C9C4B8; --accent: #FF9E1B;
+    --ok: #7bc47f; --out: #e06c5c;
+  }
+  * { box-sizing: border-box; }
+  body { font-family: Georgia, 'Times New Roman', serif; background: var(--bg); color: var(--text);
+         margin: 0; line-height: 1.5; }
+  header { text-align: center; padding: 2.5rem 1rem 1rem; }
+  header h1 { font-size: 2.2rem; margin: 0 0 0.25rem; }
+  header .tag { color: var(--accent); font-style: italic; margin: 0 0 0.5rem; }
+  header .addr { color: var(--muted); margin: 0; font-size: 0.95rem; }
+  main { max-width: 62rem; margin: 0 auto; padding: 1rem; }
+  .bar { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin: 1rem 0; }
+  .bar input[type="search"] { flex: 1 1 16rem; padding: 0.6rem 0.8rem; border-radius: 0.5rem;
+    border: 1px solid #3a3a46; background: var(--surface); color: var(--text); font-size: 1rem; }
+  .bar .count { color: var(--muted); font-size: 0.9rem; }
+  .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .chip { border: 1px solid #3a3a46; background: var(--surface); color: var(--muted);
+    border-radius: 999px; padding: 0.25rem 0.7rem; font-size: 0.85rem; cursor: pointer; font-family: inherit; }
+  .chip[aria-pressed="true"] { background: var(--accent); color: #14100a; border-color: var(--accent); font-weight: bold; }
+  h2 { border-bottom: 2px solid var(--accent); padding-bottom: 0.3rem; margin-top: 2.2rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0.8rem; }
+  .card { background: var(--surface); border: 1px solid #2c2c38; border-radius: 0.6rem; padding: 0.9rem; }
+  .card h3 { margin: 0 0 0.2rem; font-size: 1.05rem; }
+  .card .brand { color: var(--muted); font-size: 0.85rem; margin: 0 0 0.5rem; }
+  .card .row { display: flex; justify-content: space-between; align-items: center; }
+  .price { color: var(--accent); font-weight: bold; }
+  .badge { font-size: 0.75rem; border-radius: 999px; padding: 0.1rem 0.55rem; }
+  .badge.in { background: #1e3320; color: var(--ok); }
+  .badge.out { background: #3a1f1b; color: var(--out); }
+  .heat { font-size: 0.8rem; color: var(--muted); margin-top: 0.45rem; }
+  .heat .flames { color: var(--accent); letter-spacing: 0.1em; }
+  .recipe p { color: var(--muted); margin: 0.3rem 0 0; font-size: 0.9rem; }
+  .recipe p b { color: var(--text); font-weight: normal; }
+  .msg { text-align: center; color: var(--muted); padding: 2rem 1rem; }
+  footer { text-align: center; color: var(--muted); font-size: 0.85rem; padding: 2rem 1rem 3rem; }
+  footer a { color: var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="store-name">Olive &amp; Vinnie's</h1>
+  <p class="tag">Olive oils, vinegars, hot sauces &amp; more</p>
+  <p class="addr">449 N. Main St, Glen Ellyn, IL · (630) 534-6457</p>
+</header>
+<main>
+  <div class="bar">
+    <input type="search" id="q" placeholder="Search the shelf…" aria-label="Search the shelf">
+    <span class="count" id="count"></span>
+  </div>
+  <div class="chips" id="heat-chips" role="group" aria-label="Filter by heat"></div>
+
+  <h2>On the shelf</h2>
+  <div id="products"><p class="msg">Loading the shelf…</p></div>
+
+  <h2>Recipes from the store</h2>
+  <div id="recipes"><p class="msg">Loading recipes…</p></div>
+</main>
+<footer>
+  <p id="updated"></p>
+  <p>Store shelf powered by <a href="https://rumaner-consulting.com/">Rumaner Consulting</a></p>
+</footer>
+
+<script>
+// Merchant home page template (Rumaner Consulting).
+// The storeId is the first path segment of this page's address, e.g.
+//   https://rumaner-consulting.com/olive-and-vinnies/  ->  storeId "olive-and-vinnies"
+// The shelf pack is fetched from ../shelf/<storeId>.json behind the scenes;
+// customers only ever see this page, never the raw shelf file.
+// To reuse for a new merchant: copy this folder under the new storeId,
+// update the header text above, and publish that store's shelf pack.
+(function () {
+  var storeId = location.pathname.split('/').filter(Boolean)[0] || '';
+  var HEAT = { mild: 1, medium: 2, hot: 3, extraHot: 4, extreme: 5 };
+  var HEAT_LABEL = { mild: 'Mild', medium: 'Medium', hot: 'Hot', extraHot: 'Extra hot', extreme: 'Extreme' };
+  var products = [], byId = {}, activeHeat = '';
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function money(n) { return '$' + Number(n).toFixed(2); }
+
+  function renderProducts() {
+    var q = document.getElementById('q').value.trim().toLowerCase();
+    var list = products.filter(function (p) {
+      if (activeHeat && p.heat !== activeHeat) return false;
+      if (q && (p.name + ' ' + p.brand).toLowerCase().indexOf(q) === -1) return false;
+      return true;
+    });
+    document.getElementById('count').textContent =
+      list.length + ' of ' + products.length + ' products';
+    if (!list.length) {
+      document.getElementById('products').innerHTML = '<p class="msg">Nothing on the shelf matches that.</p>';
+      return;
+    }
+    document.getElementById('products').innerHTML = '<div class="grid">' + list.map(function (p) {
+      var flames = '';
+      for (var i = 0; i < (HEAT[p.heat] || 0); i++) flames += '●';
+      return '<article class="card"><h3>' + esc(p.name) + '</h3>' +
+        '<p class="brand">' + esc(p.brand) + '</p>' +
+        '<div class="row"><span class="price">' + money(p.price) + '</span>' +
+        (p.inStock ? '<span class="badge in">In stock</span>' : '<span class="badge out">Out of stock</span>') +
+        '</div>' +
+        (p.heat ? '<p class="heat">Heat: <span class="flames">' + flames + '</span> ' + esc(HEAT_LABEL[p.heat] || p.heat) + '</p>' : '') +
+        '</article>';
+    }).join('') + '</div>';
+  }
+
+  function renderRecipes(recipes) {
+    if (!recipes.length) {
+      document.getElementById('recipes').innerHTML = '<p class="msg">No recipes yet.</p>';
+      return;
+    }
+    document.getElementById('recipes').innerHTML = '<div class="grid">' + recipes.map(function (r) {
+      var names = (r.productIds || []).map(function (id) {
+        return byId[id] ? byId[id].name : '';
+      }).filter(Boolean);
+      return '<article class="card recipe"><h3>' + esc(r.title) + '</h3>' +
+        (names.length ? '<p>Made with: <b>' + esc(names.join(', ')) + '</b></p>' : '') +
+        '</article>';
+    }).join('') + '</div>';
+  }
+
+  function renderChips() {
+    var heats = Object.keys(HEAT).filter(function (h) {
+      return products.some(function (p) { return p.heat === h; });
+    });
+    var html = '<button class="chip" data-heat="" aria-pressed="' + (activeHeat === '') + '">All heat levels</button>';
+    heats.forEach(function (h) {
+      html += '<button class="chip" data-heat="' + h + '" aria-pressed="' + (activeHeat === h) + '">' + HEAT_LABEL[h] + '</button>';
+    });
+    var el = document.getElementById('heat-chips');
+    el.innerHTML = html;
+    el.addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-heat]');
+      if (!b) return;
+      activeHeat = b.getAttribute('data-heat');
+      renderChips(); renderProducts();
+    });
+  }
+
+  fetch('../shelf/' + encodeURIComponent(storeId) + '.json', { cache: 'no-cache' })
+    .then(function (r) { if (!r.ok) throw new Error('shelf unavailable'); return r.json(); })
+    .then(function (pack) {
+      products = pack.products || [];
+      products.forEach(function (p) { byId[p.id] = p; });
+      if (pack.storeName) {
+        document.getElementById('store-name').textContent = pack.storeName;
+        document.title = pack.storeName + ' — Glen Ellyn, IL';
+      }
+      if (pack.publishedAt) {
+        var d = new Date(pack.publishedAt);
+        document.getElementById('updated').textContent =
+          'Shelf updated ' + d.toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' }) + '.';
+      }
+      renderChips();
+      renderProducts();
+      renderRecipes(pack.recipes || []);
+      document.getElementById('q').addEventListener('input', renderProducts);
+    })
+    .catch(function () {
+      document.getElementById('products').innerHTML =
+        '<p class="msg">The shelf could not be loaded just now. Please ask a member of staff — we are happy to help.</p>';
+      document.getElementById('recipes').innerHTML = '';
+    });
+})();
+</script>
+</body>
+</html>
